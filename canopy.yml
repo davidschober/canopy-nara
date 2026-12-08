@@ -1,14 +1,15 @@
-title: Site title
-# The absolutezero test collection: a static IIIF level 0 service on GitHub
-# Pages, built with `tiles: browser` (one pyramidal TIFF per image).
+title: NARA High-Resolution TIFFs
+# Test site: 15 random NARA TIFFs from Wikimedia Commons, published as a static
+# IIIF level 0 service by absolutezero-nara with `tiles: browser`.
 collection:
-  - https://davidschober.github.io/absolutezero/iiif/collection.json
+  - https://davidschober.github.io/absolutezero-nara/iiif/collection.json
 metadata:
-  - Type
-  - Created
+  - Date
+  - Creator
 featured:
-  - https://davidschober.github.io/absolutezero/iiif/manifests/gradient-study.json
-  - https://davidschober.github.io/absolutezero/iiif/manifests/three-page-notebook.json
+  - https://davidschober.github.io/absolutezero-nara/iiif/manifests/docks-of-seattle-on-elliott-bay-one-of-america-s-busiest-sea-16610903.json
+  - https://davidschober.github.io/absolutezero-nara/iiif/manifests/do-more-for-doolittle-nara-534293-16183048.json
+  - https://davidschober.github.io/absolutezero-nara/iiif/manifests/loading-platform-and-waiting-room-of-the-union-station-in-st-16646318.json
 search:
   page:
     title: Search
